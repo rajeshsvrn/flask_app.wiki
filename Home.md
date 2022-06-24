@@ -20,9 +20,9 @@ sudo ln -sT ~/flask_app /var/www/html/flask_app
 
 Create .wggi in the flash_app dir\
 
-#flaskapp.wsgi\
+#flaskapp.wsgi
 import sys\
-sys.path.insert(0, '/var/www/html/flask_app')\
+sys.path.insert(0, '/var/www/html/flask_app')
 
 #file and app name\
 from app import app as application
