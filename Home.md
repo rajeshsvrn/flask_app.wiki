@@ -76,7 +76,7 @@ We'll be using Stored procedures for our Python application to interact with the
 
 When creating a stored procedure to create a user in the tbl_user table, first we need to check if a user with the same username already exists. If it exists, we need to throw an error to the user, otherwise we'll create the user in the user table. Here is how the stored procedure sp_createUser would look:\
 
-DELIMITER $$ CREATE PROCEDURE sp_createUser(\  
+DELIMITER $$ CREATE PROCEDURE sp_createUser(    
 IN p_name VARCHAR(20),  
 IN p_username VARCHAR(20),  
 IN p_password VARCHAR(20) )   
@@ -93,14 +93,14 @@ ELSE
     values  
     (  
         p_name,  
-        p_username,\
-        p_password
-    );\
+        p_username,  
+        p_password  
+    );  
   
-END IF;\
-END$$ DELIMITER ;
+END IF;  
+END$$ DELIMITER ;  
 
-Creating a Stored Procedure To validate a user, we'll need a MySQL stored procedure. So create a MySQL stored procedure as shown:
+Creating a Stored Procedure To validate a user, we'll need a MySQL stored procedure. So create a MySQL stored procedure as shown:  
 
 DELIMITER $$ CREATE PROCEDURE sp_validateLogin( IN p_username VARCHAR(20) ) BEGIN select * from tbl_user where user_username = p_username; END$$ DELIMITER ;
 
