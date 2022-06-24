@@ -65,12 +65,12 @@ Enter the required password and, when logged in, execute the following command t
 
 Once the database has been created, create a table called tbl_user as shown:
 
-CREATE TABLE BucketList.tbl_user ( 
-user_id AUTO_INCREMENT, 
-user_name VARCHAR(45) NULL, 
-user_username VARCHAR(45) NULL, 
-user_password VARCHAR(45) NULL, 
-PRIMARY KEY (user_id));
+`CREATE TABLE BucketList.tbl_user ( `
+`user_id AUTO_INCREMENT, `
+`user_name VARCHAR(45) NULL, `
+`user_username VARCHAR(45) NULL, `
+`user_password VARCHAR(45) NULL, `
+`PRIMARY KEY (user_id));`
 
 We'll be using Stored procedures for our Python application to interact with the MySQL database. So, once the table tbl_user has been created, create a stored procedure called sp_createUser to sign up a user.
 
