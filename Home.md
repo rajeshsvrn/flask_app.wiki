@@ -36,17 +36,16 @@ from app import app as application
 
 WSGIDaemonProcess flaskapp threads=5
 WSGIScriptAlias / /var/www/html/flask_app/flaskapp.wsgi
-
-	<Directory flask_app>
+                <Directory flask_app>
 		WSGIProcessGroup app
 		WSGIApplicationGroup %{GLOBAL}
         	Order deny,allow
 		Allow from all
 	</Directory>
-===============================================================================================================================
+======================================================================\
 $ sudo service apache2 restart
 
-===============================================================================================================================
+=======================================================================\
 
 $ sudo tail -f /var/log/apache2/error.log
 
