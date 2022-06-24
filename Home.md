@@ -29,10 +29,10 @@ from app import app as application
 
 
 
-====================================================================================================================================================
+==========================================================================\
 #updating config file
 
-/etc/apache2/sites-enabled/000-default.conf
+/etc/apache2/sites-enabled/000-default.conf\
 
 WSGIDaemonProcess flaskapp threads=5
 WSGIScriptAlias / /var/www/html/flask_app/flaskapp.wsgi
