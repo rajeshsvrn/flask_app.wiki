@@ -30,7 +30,7 @@ from app import app as application
 
 
 ====================================================================================================================================================
-#updating config file``
+#updating config file
 
 /etc/apache2/sites-enabled/000-default.conf
 
