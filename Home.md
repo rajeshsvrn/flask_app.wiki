@@ -18,7 +18,7 @@ sudo ln -sT ~/flask_app /var/www/html/flask_app
 
 ==========================================================================
 
-Create .wggi in the flash_app dir\
+Create .wggi in the flash_app dir
 
 #flaskapp.wsgi
 import sys\
