@@ -1,14 +1,14 @@
-How to deploy python application on apache2 aws ubuntu instance
-========================================================================
+How to deploy python application on apache2 aws ubuntu instance\
+========================================================================\
 sudo apt-get update\
 sudo apt-get install apache2\
 sudo apt-get install libapache2-mod-wsgi\
 sudo apt-get install libapache2-mod-wsgi-py3\
 
 =====================================================================================================================================\
-sudo apt install python3.8
-sudo apt-get install python-pip3
-sudo pip3 install flask
+sudo apt install python3.8\
+sudo apt-get install python-pip3\
+sudo pip3 install flask\
 
 =====================================================================================================================================\
 
