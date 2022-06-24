@@ -16,15 +16,15 @@ clone the repo from git hub : # https://github.com/rajeshsvrn/flask_app.git and 
 
 sudo ln -sT ~/flask_app /var/www/html/flask_app
 
-==========================================================================\
+==========================================================================
 
-Create .wggi in the flash_app dir
+Create .wggi in the flash_app dir\
 
-#flaskapp.wsgi
-import sys
-sys.path.insert(0, '/var/www/html/flask_app')
+#flaskapp.wsgi\
+import sys\
+sys.path.insert(0, '/var/www/html/flask_app')\
 
-#file and app name
+#file and app name\
 from app import app as application
 
 
