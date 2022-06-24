@@ -5,19 +5,19 @@ sudo apt-get install apache2\
 sudo apt-get install libapache2-mod-wsgi\
 sudo apt-get install libapache2-mod-wsgi-py3
 
-=====================================================================================================================================\
+=========================================================================\
 sudo apt install python3.8\
 sudo apt-get install python-pip3\
 sudo pip3 install flask
 
-=====================================================================================================================================\
+==========================================================================\
 
-clone the repo from git hub : https://github.com/rajeshsvrn/flask_app.git
-and link to it from the site-root defined in apache’s configuration (/var/www/html by default, see /etc/apache2/sites-enabled/000-default.conf for the current value).
+clone the repo from git hub : https://github.com/rajeshsvrn/flask_app.git\
+and link to it from the site-root defined in apache’s configuration (/var/www/html by default, see /etc/apache2/sites-enabled/000-default.conf for the\ current value).\
 
 sudo ln -sT ~/flask_app /var/www/html/flask_app
 
-======================================================================================================================================
+======================================================================================================================================\
 
 Create .wggi in the flash_app dir
 
