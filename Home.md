@@ -9,7 +9,7 @@ sudo apt-get install libapache2-mod-wsgi-py
 sudo apt install python3.8  
 sudo apt-get install python-pip3  
 sudo pip3 install flask  
-sudo pip install flask-mysql
+sudo pip3 install flask-mysql
 
 ==========================================================================  
 
