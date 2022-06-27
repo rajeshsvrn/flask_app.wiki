@@ -109,8 +109,8 @@ Creating a Stored Procedure To validate a user, we'll need a MySQL stored proced
 
 
 
-      DELIMITER   
-      $$ CREATE PROCEDURE sp_validateLogin(  
+      DELIMITER $$   
+      CREATE PROCEDURE sp_validateLogin(  
        IN p_username VARCHAR(20) 
        )    
       BEGIN   
